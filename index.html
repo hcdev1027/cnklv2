@@ -979,6 +979,7 @@
 
   <!-- Offline Data Scripts (no CORS / no fetch needed under file://) -->
   <script src="data/manifest.js"></script>
+<<<<<<< HEAD
   <script src="data/phan_1_bao_xoc_chuot.js"></script>
   <script src="data/phan_1_cat_got.js"></script>
   <script src="data/phan_1_duc.js"></script>
@@ -993,6 +994,17 @@
   <script src="data/phan_2_chuong_3.js"></script>
   <script src="data/phan_2_chuong_4.js"></script>
   <script src="data/phan_2_chuong_5.js"></script>
+=======
+  <script src="data/bao_xoc_chuot.js"></script>
+  <script src="data/cat_got.js"></script>
+  <script src="data/duc.js"></script>
+  <script src="data/gia_cong_ap_luc.js"></script>
+  <script src="data/han.js"></script>
+  <script src="data/khoan_khoet_doa.js"></script>
+  <script src="data/mai.js"></script>
+  <script src="data/phay.js"></script>
+  <script src="data/tien.js"></script>
+>>>>>>> 2b563aa0116c75ff5b79257bc2c89cce29b3d4a5
 
   <!-- Offline KaTeX -->
   <script src="vendor/katex/katex.min.js"></script>
@@ -1166,7 +1178,11 @@
       }
 
       function getTopicTitle(topicId) {
+<<<<<<< HEAD
         if (topicId === "all") return "Tất cả " + ALL_TOPICS.length + " chuyên đề";
+=======
+        if (topicId === "all") return "Tất cả 9 chuyên đề";
+>>>>>>> 2b563aa0116c75ff5b79257bc2c89cce29b3d4a5
         if (topicId === "wrong") return "Các câu làm sai";
         const found = ALL_TOPICS.find((t) => t.id === topicId);
         return found ? found.title : "";
